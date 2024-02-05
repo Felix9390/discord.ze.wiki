@@ -13,6 +13,3 @@ Let's learn it together
 [Prefix and Status](https://github.com/Felix9390/discord.ze/wiki/Basic-stuff-in-discord.ze)
 
 [Useful Functions](https://github.com/Felix9390/discord.ze/wiki/Small-Functions)
-
-
-*Written By Felix543*
