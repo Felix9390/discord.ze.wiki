@@ -8,4 +8,6 @@ discord.ze is a language in which you can create discord bots very easily.
 
 [Making commands in discord.ze](https://github.com/Felix9390/discord.ze/wiki/Making-commands-in-discord.ze)
 
+
+
 [Prefix and Status](https://github.com/Felix9390/discord.ze/wiki/Basic-stuff-in-discord.ze)[Useful Functions](https://github.com/Felix9390/discord.ze/wiki/Small-Functions)
