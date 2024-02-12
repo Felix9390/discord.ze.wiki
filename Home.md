@@ -19,5 +19,6 @@ Let's learn it together
 [If Else Statements](https://github.com/Felix9390/discord.ze/wiki/If-else-Statement)
 
 
-Developers: Felix and Costikoooo
-I hope you like our programming language.
+### Developers: Felix and Costikoooo
+
+### I hope you like our programming language.
