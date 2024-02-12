@@ -17,3 +17,7 @@ Let's learn it together
 [Example Discord bot code](https://github.com/Felix9390/discord.ze/wiki/Example-codes)
 
 [If Else Statements](https://github.com/Felix9390/discord.ze/wiki/If-else-Statement)
+
+
+Developers: Felix and Costikoooo
+I hope you like our programming language.
