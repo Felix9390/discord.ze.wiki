@@ -26,6 +26,8 @@ $roles - Tells all roles in the server
 
 $prefix - Tells the prefix
 
+there are many other cool functions! but we'll cover them later.
+
 Now let's learn how to use them, let's take one of them, like $server. We'll use it in the code now.
 Here's the code:
 
