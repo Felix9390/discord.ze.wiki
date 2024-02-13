@@ -1,5 +1,3 @@
-# Making basic stuff in discord.ze
-## How to set prefix and status of discord bot in discord.ze
 
 In this page, we'll learn how to set prefix and status of a discord bot in discord.ze
 setting prefix and status in discord.ze is very easy.
